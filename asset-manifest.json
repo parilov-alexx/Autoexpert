@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/Autoexpert/static/css/main.14384056.css",
-    "main.js": "/Autoexpert/static/js/main.f588e720.js",
+    "main.js": "/Autoexpert/static/js/main.f2dbd47e.js",
     "index.html": "/Autoexpert/index.html",
     "main.14384056.css.map": "/Autoexpert/static/css/main.14384056.css.map",
-    "main.f588e720.js.map": "/Autoexpert/static/js/main.f588e720.js.map"
+    "main.f2dbd47e.js.map": "/Autoexpert/static/js/main.f2dbd47e.js.map"
   },
   "entrypoints": [
     "static/css/main.14384056.css",
-    "static/js/main.f588e720.js"
+    "static/js/main.f2dbd47e.js"
   ]
 }
