@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/autoexpert/static/css/main.14384056.css",
+    "main.js": "/autoexpert/static/js/main.f588e720.js",
+    "index.html": "/autoexpert/index.html",
+    "main.14384056.css.map": "/autoexpert/static/css/main.14384056.css.map",
+    "main.f588e720.js.map": "/autoexpert/static/js/main.f588e720.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.14384056.css",
+    "static/js/main.f588e720.js"
+  ]
+}
