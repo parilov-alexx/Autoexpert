@@ -1,0 +1,112 @@
+.results {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.results__card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  padding: 50px 40px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.results__emoji {
+  font-size: 80px;
+  margin-bottom: 20px;
+  
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.results__title {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  background: linear-gradient(45deg, #ffd700, #ff6b6b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.results__score {
+  margin: 30px 0;
+}
+
+.results__score-number {
+  font-size: 72px;
+  font-weight: 900;
+  color: #4ecdc4;
+  text-shadow: 0 0 30px rgba(78, 205, 196, 0.6);
+  line-height: 1;
+}
+
+.results__score-label {
+  font-size: 18px;
+  color: #e0e0e0;
+  margin-top: 10px;
+}
+
+.results__description {
+  font-size: 18px;
+  color: #e0e0e0;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.results__button {
+  padding: 18px 40px;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.results__button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(102, 126, 234, 0.6);
+}
+
+@media (max-width: 600px) {
+  .results__card {
+    padding: 30px 20px;
+  }
+  
+  .results__title {
+    font-size: 24px;
+  }
+  
+  .results__score-number {
+    font-size: 56px;
+  }
+  
+  .results__emoji {
+    font-size: 60px;
+  }
+}
