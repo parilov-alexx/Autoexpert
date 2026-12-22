@@ -81,7 +81,7 @@ export const carsData = {
     { id: 7,  brand: 'Volkswagen',   image: asset('/assets/cars/hard/volkswagen-side.jpg') },
     { id: 8,  brand: 'Hyundai',      image: asset('/assets/cars/hard/hyundai-side.jpg') },
     { id: 9,  brand: 'Kia',          image: asset('/assets/cars/hard/kia-side.jpg') },
-    { id: 10, brand: 'Nissan',       image: asset('/assets/cars/hard/nissan-side.jpg') },
+    { id: 10, brand: 'Nissan',       image: asset('/assets/cars/hard/nissan-side.jpeg') },
     { id: 11, brand: 'Chevrolet',    image: asset('/assets/cars/hard/chevrolet-side.jpg') },
     { id: 12, brand: 'Mazda',        image: asset('/assets/cars/hard/mazda-side.jpg') },
     { id: 13, brand: 'Лада',         image: asset('/assets/cars/hard/lada-side.jpg') },
